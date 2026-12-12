@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAP Assignment 1</title>
+</head>
+
+<body>
+
+    <header>
+        <section id="header">
+            <h1>Parth Shrestha Khanal</h1>
+        
+            <p>Computer Engineer student who loves building things for the web</p>
+
+            <nav>
+                <a href="#about">About</a> | 
+                <a href="#education">Education</a> | 
+                <a href="#interests">Interests</a> | 
+                <a href="#contact">Contact</a>
+            </nav>
+        </section>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="images/profile.jpg" alt="Profile Picture" width="150">
+
+            <p>
+                I am a third-year fifth-semester Computer Engineering student. I enjoy solving problems
+                with code and I am learning web development this semester. In my free time, I like to
+                watch Formula 1, play video games and listen to the music.
+
+                Visit <a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools</a> to learn more about coding.
+                It is my favourite website to learn coding.
+            </p>
+        </section>
+
+        <section id="education">
+            <h3>Education</h3>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Bachelor (Running)</td>
+                        <td>Engineering College</td>
+                        <td>2023 - Present</td>
+                    </tr>
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Higher Secondary Education</td>
+                        <td>2021 - 2023</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Secondary School</td>
+                        <td>2021</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interests">
+            <h2>Interests</h2>
+
+            <h3>My Hobbies</h3>
+            <ul>
+                <li>Watching Formula 1</li>
+                <li>Playing video games</li>
+                <li>Listening to music</li>
+                <li>Learning web development</li>
+            </ul>
+            <h3>My Goals This Semester</h3>
+            <ol>
+                <li>Improve my HTML and web development skills.</li>
+                <li>Build a personal portfolio website.</li>
+                <li>Complete my web development assignments on time.</li>
+            </ol>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+                <label for="name" required>Full Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="phone">Phone (10 digits):</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required><br><br>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </fieldset><br><br>
+
+                <label for="program">Program:</label>
+                <select id="program" name="program" required>
+                    <option value="">-- Select --</option>
+                    <option value="computer">Computer Engineering</option>
+                    <option value="electronics">Electronics Engineering</option>
+                    <option value="civil">Civil Engineering</option>
+                </select><br><br>
+
+                <fieldset>
+                    <legend>Interests</legend>
+                    <input type="checkbox" id="web" name="interests" value="Web Development">
+                    <label for="web">Web Development</label>
+
+                    <input type="checkbox" id="ai" name="interests" value="AI">
+                    <label for="ai">AI</label>
+
+                    <input type="checkbox" id="networks" name="interests" value="Networks">
+                    <label for="networks">Networks</label>
+                </fieldset><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" required></textarea><br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Parth Shrestha Khanal | <a href="#header">Back To Top</a></p>
+    </footer>
+
+</body>
+</html>
