@@ -204,10 +204,3 @@ SELECT * FROM Enrollment;
 SELECT * FROM Book_Credit;
 
 
-
-
--- DISTINCT
--- CONCAT(__,"",__)
--- AS
-
--- SELECT
